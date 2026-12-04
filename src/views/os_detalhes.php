@@ -28,7 +28,7 @@ if (!$os) { header('Location: ordens.php'); exit; }
 <head><meta charset="UTF-8"><title>TechOS — Detalhes da OS #<?= $os['id'] ?></title></head>
 <body style="margin:0; font-family:sans-serif; background:#f1f5f9; display:flex; justify-content:center; align-items:flex-start; padding:2rem; min-height:100vh; box-sizing:border-box;">
     <div style="background:white; padding:2.5rem; border-radius:8px; box-shadow:0 4px 12px rgba(0,0,0,0.1); width:100%; max-width:800px;">
-        <div style="display:flex; justify-content:space-between; align-items:center; border-bottom:2px solid #2563eb; padding-bottom:0.75rem; margin-bottom:1.5rem;">
+        <div style="display:flex; justify-content:space-between; align-items:center; border-bottom:2px solid #7c3aed; padding-bottom:0.75rem; margin-bottom:1.5rem;">
             <h2 style="margin:0; color:#1e293b; font-size:1.5rem;">Ordem de Serviço #<?= $os['id'] ?></h2>
             <a href="ordens.php" style="color:#64748b; text-decoration:none; font-weight:bold; font-size:0.9rem;">← Voltar para a Listagem</a>
         </div>
@@ -50,7 +50,7 @@ if (!$os) { header('Location: ordens.php'); exit; }
                 <label style="font-size:0.85rem; font-weight:bold; color:#334155;">Valor do Serviço (R$)</label>
                 <input type="number" step="0.01" name="preco" value="<?= $os['preco'] ?>" style="width:100%; padding:0.5rem; border:1px solid #cbd5e1; border-radius:4px; box-sizing:border-box;">
             </div>
-            <button type="submit" style="background:#2563eb; color:white; padding:0.55rem 1rem; border:none; border-radius:4px; font-weight:bold; cursor:pointer;">Atualizar OS</button>
+            <button type="submit" style="background:#7c3aed; color:white; padding:0.55rem 1rem; border:none; border-radius:4px; font-weight:bold; cursor:pointer;">Atualizar OS</button>
             <div style="grid-column: 1 / -1;">
                 <label style="font-size:0.85rem; font-weight:bold; color:#334155;">Laudo Técnico / Observações</label>
                 <textarea name="laudo" rows="2" style="width:100%; padding:0.5rem; border:1px solid #cbd5e1; border-radius:4px; box-sizing:border-box;"><?= htmlspecialchars($os['laudo'] ?? '') ?></textarea>
@@ -60,7 +60,7 @@ if (!$os) { header('Location: ordens.php'); exit; }
         <div style="margin-bottom:1.5rem;">
             <h4 style="margin:0 0 0.5rem 0; color:#475569; border-bottom:1px solid #e2e8f0; padding-bottom:0.25rem;">Informações Gerais</h4>
             <p style="margin:0.25rem 0; color:#334155;"><strong>Data de Abertura:</strong> <?= date('d/m/Y H:i', strtotime($os['criado_em'])) ?></p>
-            <p style="margin:0.25rem 0; color:#334155;"><strong>Status:</strong> <span style="background:#dbeafe; color:#1e40af; padding:0.15rem 0.4rem; border-radius:4px; font-weight:bold;"><?= $os['status'] ?></span></p>
+            <p style="margin:0.25rem 0; color:#334155;"><strong>Status:</strong> <span style="background:#ede9fe; color:#6d28d9; padding:0.15rem 0.4rem; border-radius:4px; font-weight:bold;"><?= $os['status'] ?></span></p>
             <p style="margin:0.25rem 0; color:#334155;"><strong>Valor do Serviço:</strong> R$ <?= number_format($os['preco'], 2, ',', '.') ?></p>
         </div>
 
