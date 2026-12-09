@@ -1,5 +1,3 @@
-cd /c/xampp/htdocs/techos-camilly-ravenna
-cat << 'EOF' > src/style.css
 :root {
     --roxo-escuro: #3b0764;
     --roxo-principal: #6b21a8;
@@ -75,6 +73,14 @@ textarea {
     font-size: 15px;
     color: var(--texto-principal);
     background-color: #faf5ff;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: var(--roxo-principal);
+    box-shadow: 0 0 0 3px rgba(107, 33, 168, 0.15);
+    background-color: var(--branco);
 }
 
 button,
@@ -94,6 +100,7 @@ a.btn {
     text-decoration: none;
     cursor: pointer;
     margin-top: 10px;
+    transition: background-color 0.2s, transform 0.1s;
 }
 
 button:hover,
@@ -101,6 +108,7 @@ input[type="submit"]:hover,
 .btn:hover,
 a.btn:hover {
     background-color: var(--roxo-hover) !important;
+    transform: translateY(-1px);
 }
 
 .btn-danger, a[href*="logout"], a[href*="excluir"] {
@@ -113,11 +121,17 @@ a.btn:hover {
     display: inline-block;
 }
 
+.btn-danger:hover, a[href*="logout"]:hover, a[href*="excluir"]:hover {
+    background-color: var(--perigo-hover) !important;
+}
+
 table {
     width: 100%;
     border-collapse: collapse;
     margin-top: 16px;
     background-color: var(--branco);
+    border-radius: 8px;
+    overflow: hidden;
 }
 
 th {
@@ -125,11 +139,17 @@ th {
     color: var(--branco);
     text-align: left;
     padding: 12px;
+    font-weight: 600;
 }
 
 td {
     padding: 12px;
     border-bottom: 1px solid var(--roxo-suave);
+    color: var(--texto-principal);
+}
+
+tr:hover td {
+    background-color: #faf5ff;
 }
 
 a {
@@ -137,4 +157,7 @@ a {
     font-weight: 600;
     text-decoration: none;
 }
-EOF
+
+a:hover {
+    text-decoration: underline;
+}
