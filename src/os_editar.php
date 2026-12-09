@@ -73,6 +73,7 @@ $equipamentos = $conn->query("SELECT id, tipo, marca, modelo FROM equipamentos")
         .back-link { display: inline-block; margin-top: 15px; text-decoration: none; color: #0056b3; }
         .msg { margin-bottom: 15px; color: green; font-weight: bold; }
     </style>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <div class="container">

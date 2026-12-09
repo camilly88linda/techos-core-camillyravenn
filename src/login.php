@@ -36,6 +36,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 <head>
     <meta charset="UTF-8">
     <title>TechOS - Login</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <h2>Login no Sistema TechOS</h2>

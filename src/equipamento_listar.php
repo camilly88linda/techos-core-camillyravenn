@@ -22,6 +22,7 @@ try {
         th, td { border: 1px solid #ccc; padding: 10px; text-align: left; }
         th { background-color: #f4f4f4; }
     </style>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <h2>Lista de Equipamentos Cadastrados</h2>

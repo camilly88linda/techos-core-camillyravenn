@@ -45,6 +45,7 @@ try {
         th { background-color: #f4f4f4; }
         .filter-form { margin-top: 15px; margin-bottom: 15px; background: #f1f1f1; padding: 10px; border-radius: 5px; }
     </style>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <h2>Lista de Ordens de Serviço (OS)</h2>

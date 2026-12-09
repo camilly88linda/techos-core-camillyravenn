@@ -46,6 +46,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 <head>
     <meta charset="UTF-8">
     <title>TechOS - Abertura de Ordem de Serviço</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <h2>Abrir Nova Ordem de Serviço (OS)</h2>

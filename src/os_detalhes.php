@@ -58,6 +58,7 @@ try {
             .btn-group { display: none; }
         }
     </style>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <div class="container">
