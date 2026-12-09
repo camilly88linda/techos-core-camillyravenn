@@ -7,16 +7,78 @@ require_once 'verificar.php';
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TechOS - Painel de Controle</title>
+    <link rel="stylesheet" href="style.css">
     <style>
-        body { font-family: Arial, sans-serif; margin: 40px; background-color: #f9f9f9; color: #333; }
-        .container { max-width: 800px; margin: auto; background: white; padding: 30px; border-radius: 8px; box-shadow: 0px 0px 10px rgba(0,0,0,0.1); }
-        .header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #ddd; padding-bottom: 15px; margin-bottom: 20px; }
-        h1 { color: #0056b3; font-size: 24px; margin: 0; }
-        .logout-btn { background-color: #dc3545; color: white; padding: 8px 15px; text-decoration: none; border-radius: 4px; font-size: 14px; }
-        .logout-btn:hover { background-color: #bd2130; }
-        .menu { display: flex; flex-direction: column; gap: 15px; margin-top: 20px; }
-        .menu a { padding: 12px 20px; background-color: #0056b3; color: white; text-decoration: none; border-radius: 5px; text-align: center; font-weight: bold; transition: background 0.3s; }
-        .menu a:hover { background-color: #003d82; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 40px 15px;
+            background: linear-gradient(135deg, #f5f3ff 0%, #ede9fe 100%);
+            color: #1e1b4b;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .container {
+            max-width: 800px;
+            width: 100%;
+            margin: auto;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid #d8b4fe;
+            box-shadow: 0 10px 25px rgba(59, 7, 100, 0.08);
+        }
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #e9d5ff;
+            padding-bottom: 15px;
+            margin-bottom: 20px;
+        }
+        h1 {
+            color: #3b0764;
+            font-size: 24px;
+            margin: 0;
+        }
+        p {
+            color: #4c1d95;
+        }
+        .logout-btn {
+            background-color: #dc2626;
+            color: #ffffff;
+            padding: 8px 15px;
+            text-decoration: none;
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: 600;
+            transition: background-color 0.2s;
+        }
+        .logout-btn:hover {
+            background-color: #b91c1c;
+        }
+        .menu {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        .menu a {
+            padding: 12px 20px;
+            background-color: #6b21a8;
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 8px;
+            text-align: center;
+            font-weight: 600;
+            transition: background-color 0.2s, transform 0.1s;
+        }
+        .menu a:hover {
+            background-color: #7e22ce;
+            transform: translateY(-1px);
+        }
     </style>
 </head>
 <body>
