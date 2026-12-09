@@ -1,0 +1,32 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="k7Mt7PN_rcFPdzYk9VaN">
+    <mxGraphModel dx="1030" dy="506" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="4LfPJcL9lsNUJSMV9TCu-2" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontColor=#1a1a1a;" value="&lt;b&gt;Arquitetura Cliente-Servidor em 3 Camadas — Sistema TechOS&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="540" x="350" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="4LfPJcL9lsNUJSMV9TCu-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;arcSize=12;" value="&lt;b&gt;Camada de Apresentação (Frontend)&lt;/b&gt;&lt;br&gt;&lt;br&gt;Navegador Web&lt;br&gt;(HTML5, CSS3, JavaScript)" vertex="1">
+          <mxGeometry height="110" width="200" x="270" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="4LfPJcL9lsNUJSMV9TCu-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;arcSize=12;" value="&lt;b&gt;Camada de Aplicação (Backend)&lt;/b&gt;&lt;br&gt;&lt;br&gt;API RESTful&lt;br&gt;(Node.js / Express ou PHP 8 / XAMPP)" vertex="1">
+          <mxGeometry height="110" width="210" x="590" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="4LfPJcL9lsNUJSMV9TCu-5" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=13;" value="&lt;b&gt;Camada de Dados (Persistência)&lt;/b&gt;&lt;br&gt;&lt;br&gt;MySQL Server / Workbench" vertex="1">
+          <mxGeometry height="130" width="180" x="910" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="4LfPJcL9lsNUJSMV9TCu-6" edge="1" parent="1" source="4LfPJcL9lsNUJSMV9TCu-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=classic;endArrow=classic;strokeWidth=2;fontSize=11;fillColor=#dae8fc;strokeColor=#6c8ebf;" target="4LfPJcL9lsNUJSMV9TCu-4" value="&lt;b&gt;HTTP / JSON&lt;/b&gt;&lt;br&gt;(GET, POST, PUT, DELETE)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="-25" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4LfPJcL9lsNUJSMV9TCu-7" edge="1" parent="1" source="4LfPJcL9lsNUJSMV9TCu-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;startArrow=classic;endArrow=classic;strokeWidth=2;fontSize=11;fillColor=#d5e8d4;strokeColor=#82b366;" target="4LfPJcL9lsNUJSMV9TCu-5" value="&lt;b&gt;SQL / TCP&lt;/b&gt;&lt;br&gt;(Porta 3306)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="-25" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
